@@ -22,7 +22,8 @@ const maitreemistry = {
     achievements: [
         "ISC School Topper 2023 🏆",
         "Co-Author of 'Words of the Silent Souls' (Published: October 2024) 📖",
-        "JPMorganChase Code for Good Participant, Mumbai 2025 💼"
+        "JPMorganChase Code for Good Participant, Mumbai 2025 💼",
+        "GATE CS 2026 Qualified (AIR 7514)
     ],
     activities: [
         "Attended technical workshops & completed online courses",
