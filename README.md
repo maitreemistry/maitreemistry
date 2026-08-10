@@ -40,6 +40,14 @@ const maitreemistry = {
 <tr>
 <td>
 
+**🖥️ Software Engineer Program Intern**  
+*JPMorgan Chase & Co.* | May 2026 - July 2026  
+- Working in Prime Finance Division
+- Developing Execution Tracker
+
+</td>
+<td>
+
 **🔬 Machine Learning Intern**  
 *BosLeo Technology Private Limited* | June 2025 - July 2025  
 - Working on ML algorithms and data analysis
