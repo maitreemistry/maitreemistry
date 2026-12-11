@@ -18,7 +18,7 @@ const maitreemistry = {
     location: "Valsad, Gujarat, India",
     education: "B.Tech Computer Engineering @ Pandit Deendayal Energy University (2023-2027)",
     minor: "Internet of Things (IoT)",
-    currentFocus: ["Web Development", "Machine Learning", "IoT"],
+    currentFocus: ["Backend Engineering", "System Design", "Java & Spring Boot", "Python"],
     achievements: [
         "ISC School Topper 2023 🏆",
         "Co-Author of 'Words of the Silent Souls' (Published: October 2024) 📖",
@@ -69,31 +69,45 @@ const maitreemistry = {
 
 <div align="center">
 
-### Programming Languages
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Web Development
+### Backend & Frameworks
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-### Database & Tools
+### Databases
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 
-### IoT & Embedded
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=Espressif&logoColor=white)
+### AI & ML
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 </div>
 
@@ -119,36 +133,28 @@ const maitreemistry = {
 <tr>
 <td width="50%">
 
-### 🏪 [Inventory Management System](https://github.com/maitreemistry/inventory-management-system)
-A comprehensive platform for managing inventory with real-time tracking and analytics.
+### ⚡ [Go API Gateway](https://github.com/maitreemistry/go-api-gateway)
+Production-grade API gateway built from scratch in Go with zero frameworks. Features reverse proxy, JWT auth, token-bucket rate limiting, round-robin load balancing, and circuit breaker — all hand-written.
 
-**Tech Stack:** `PHP` `MySQL`
+**Tech Stack:** `Go` `Redis` `Docker` `JWT`
 
 </td>
 <td width="50%">
 
-### 🎉 [Event Management Platform](https://github.com/maitreemistry/event-management-platform) 
-Full-featured event management solution with booking and notification systems.
+### 💬 [Common Room](https://github.com/maitreemistry/common-room)
+Real-time chat application with guest-based sessions, room-based messaging, and Redis-backed message history. Uses Socket.IO for live events and presence tracking.
 
-**Tech Stack:** `PERN`
+**Tech Stack:** `Express.js` `React` `Socket.IO` `Redis` `Docker`
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" colspan="2" align="center">
 
-### 📱 [QR Code Generator](https://github.com/maitreemistry/qr-code-generator)
-Simple yet powerful tool for generating customized QR codes with various options.
+### 💳 [CreditX](https://github.com/maitreemistry/CreditX)
+AI-powered personal finance platform with personalized investment recommendations, bank statement expense analysis, welfare scheme eligibility, and loan assessment — built at ByteVerse Hackathon (Top 10, NIT Patna).
 
-**Tech Stack:** `JavaScript` `jQuery`
-
-</td>
-<td width="50%">
-
-### 🔍 [Sentiment Analysis](https://github.com/maitreemistry/sentiment-analysis-python)
-ML-powered sentiment analysis tool for processing and analyzing text data emotions.
-
-**Tech Stack:** `Python` `Machine Learning` `NLP`
+**Tech Stack:** `FastAPI` `Python` `TypeScript` `PostgreSQL` `Llama`
 
 </td>
 </tr>
@@ -168,21 +174,26 @@ ML-powered sentiment analysis tool for processing and analyzing text data emotio
 ```mermaid
 mindmap
   root((Maitree's Focus))
-    Web Development
-      Next.js 
-      PHP
-      MERN Stack
-    Machine Learning
-      Data Analysis
-      Predictive Models
-      AI Integration
-    Internet of Things
-      Arduino Programming
-      ESP32 
-      Sensor Integration
-    Writing
-      Poetry
-      Research
+    Backend Engineering
+      System Design
+      REST APIs
+      Microservices
+    Java & Spring Boot
+      Enterprise Services
+      Production Systems
+    Python
+      FastAPI
+      ML & RAG Pipelines
+    Go
+      API Gateway
+      Concurrency
+    JavaScript / TypeScript
+      Node.js & Express
+      React & Next.js
+    DevOps
+      Docker
+      AWS
+      CI/CD
 ```
 
 ## 🌟 Let's Connect!
@@ -194,12 +205,10 @@ mindmap
   <a href="https://github.com/maitreemistry">
     <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://x.com/maitree_mistry">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
 </div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</div>
-
 
 ---
 <img src="https://visitor-badge.laobi.icu/badge?page_id=maitreemistry.maitreemistry" alt="Visitor Badge" />
