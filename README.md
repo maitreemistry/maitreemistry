@@ -203,7 +203,7 @@ You are on the root page. Open the branch that sounds like you.
   <img src="https://streak-stats.demolab.com/?user=maitreemistry&background=21152B&border=21152B&ring=EDA74F&fire=F08BAE&currStreakLabel=EDA74F&currStreakNum=F6E6E4&sideNums=F6E6E4&sideLabels=BBA3C2&dates=BBA3C2&stroke=4C3560" alt="GitHub streak" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maitreemistry&layout=compact&langs_count=8&bg_color=21152B&title_color=EDA74F&text_color=F6E6E4&hide_border=true" alt="Top languages" />
   <img src="https://github-readme-stats.vercel.app/api?username=maitreemistry&show_icons=true&bg_color=21152B&title_color=EDA74F&text_color=F6E6E4&icon_color=F08BAE&hide_border=true" alt="GitHub stats" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maitreemistry&bg_color=21152B&color=BBA3C2&line=EDA74F&point=F08BAE&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+  <img src="assets/activity.svg" width="100%" alt="Contribution graph for the last 31 days, redrawn every day" />
 </p>
 </details>
 
